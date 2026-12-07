@@ -17,7 +17,7 @@ Backend Software Engineer with 5+ years of experience building scalable, high-av
 | Backend | Django, REST APIs, PostgreSQL, SQLAlchemy, Pytest, Microservices |
 | Frontend | React, TypeScript, HTML, CSS |
 | Cloud & DevOps | AWS (EC2, RDS, CloudWatch), Docker, CI/CD (Buildkite, TeamCity), Terraform (familiar) |
-| Practices | Domain-Driven Design, Clean Architecture, TDD, Distributed Systems, AI-Assisted Development |
+| Practices | Domain-Driven Design, Clean Architecture, TDD, Agile (Scrum, Kanban), Distributed Systems, AI-Assisted Development |
 
 ---
 
@@ -57,7 +57,7 @@ Backend Software Engineer with 5+ years of experience building scalable, high-av
 
 - Led backend development for micro-frontend initiatives, enabling scalable integration with React-based frontends
 - Refactored core APIs using domain-driven design, improving maintainability and extensibility
-- Collaborated cross-functionally with frontend engineers to deliver cohesive end-to-end features across micro-frontend architecture
+- Collaborated cross-functionally with frontend engineers, the business analyst and the product owner in an Agile delivery team (Scrum and Kanban), delivering cohesive end-to-end features across micro-frontend architecture
 - Mentored engineers on backend design and code quality through reviews and technical guidance
 
 **Site Reliability Engineer**
